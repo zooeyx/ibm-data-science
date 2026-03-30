@@ -1,28 +1,24 @@
 # IBM Data Science Professional Certificate
 
-Coursework from the [IBM Data Science Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-science) on Coursera — a 12-course program covering Python, SQL, data analysis, visualization, machine learning, and applied data science.
+Coursework from the [IBM Data Science Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-science) on Coursera.
 
-## Repository Structure
+## Courses
 
-### Course 5 — Python Project for Data Science
-Stock price and revenue analysis for Tesla (TSLA) and GameStop (GME) using `yfinance` and web scraping.
+| # | Course | Topics |
+|---|--------|--------|
+| 01 | What is Data Science? | Concepts, methodology, careers |
+| 02 | Tools for Data Science | Jupyter, RStudio, GitHub |
+| 03 | [Data Science Methodology](course-03/) | CRISP-DM, problem framing, evaluation |
+| 04 | [Python for Data Science, AI & Development](course-04/) | Types, data structures, NumPy, APIs |
+| 05 | [Python Project for Data Science](course-05/) | Stock data extraction, web scraping |
+| 06 | [Databases and SQL for Data Science](course-06/) | SQL queries, analysis, Db2 |
+| 07 | [Data Analysis with Python](course-07/) | Wrangling, EDA, model development |
+| 08 | [Data Visualization with Python](course-08/) | Matplotlib, Seaborn, Folium |
+| 09 | [Machine Learning with Python](course-09/) | Regression, classification, clustering, recommenders |
+| 10 | [Applied Data Science Capstone](course-10/) | SpaceX Falcon 9 landing prediction |
 
-| Notebook | Topic |
-|----------|-------|
-| [stock-analysis.ipynb](course-05-python-project/stock-analysis.ipynb) | Extracting and visualizing stock data |
-
-### Course 10 — Applied Data Science Capstone
-End-to-end data science project predicting whether SpaceX Falcon 9 first-stage boosters will land successfully. Covers the full pipeline from data collection through machine learning.
-
-| Notebook | Topic |
-|----------|-------|
-| [01-data-collection-api.ipynb](course-10-capstone/01-data-collection-api.ipynb) | Collecting launch data via SpaceX REST API |
-| [02-web-scraping.ipynb](course-10-capstone/02-web-scraping.ipynb) | Scraping Falcon 9 launch records from Wikipedia |
-| [03-data-wrangling.ipynb](course-10-capstone/03-data-wrangling.ipynb) | Cleaning and preparing the dataset |
-| [04-eda-sql.ipynb](course-10-capstone/04-eda-sql.ipynb) | Exploratory data analysis with SQL |
-| [05-launch-site-folium.ipynb](course-10-capstone/05-launch-site-folium.ipynb) | Interactive visual analytics with Folium maps |
-| [06-ml-prediction.ipynb](course-10-capstone/06-ml-prediction.ipynb) | Classification models (LR, SVM, Decision Tree, KNN) |
+Courses 1-2 were conceptual with no notebook labs.
 
 ## Tools & Libraries
 
-Python, Jupyter, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Folium, BeautifulSoup, SQL (SQLite), REST APIs
+Python, Jupyter, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Folium, BeautifulSoup, SQL, REST APIs
